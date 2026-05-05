@@ -1,0 +1,14 @@
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\bin\Debug\net10.0\Aluguer_Automovel.exe
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\bin\Debug\net10.0\Aluguer_Automovel.deps.json
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\bin\Debug\net10.0\Aluguer_Automovel.runtimeconfig.json
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\bin\Debug\net10.0\Aluguer_Automovel.dll
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\bin\Debug\net10.0\Aluguer_Automovel.pdb
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.AssemblyInfoInputs.cache
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.AssemblyInfo.cs
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.csproj.CoreCompileInputs.cache
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.dll
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\refint\Aluguer_Automovel.dll
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.pdb
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\Aluguer_Automovel.genruntimeconfig.cache
+C:\Users\Silo Pedro\Desktop\Terefa_POO\Aluguer_Automovel\Aluguer_Automovel\obj\Debug\net10.0\ref\Aluguer_Automovel.dll
